@@ -1,6 +1,8 @@
 def calculate(a, b):
-    print("Performing calculation in Branch 1")
+    print("Performing calculation...")
+    print("Inputs:", a, b)
     return a + b
+
 
 if __name__ == "__main__":
     x = int(input("Enter first number: "))
