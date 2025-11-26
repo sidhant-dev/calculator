@@ -1,5 +1,5 @@
 def calculate(a, b):
-    # This line will be modified differently in two branches
+    print("Calculation from Branch 2")
     return a + b
 
 if __name__ == "__main__":
